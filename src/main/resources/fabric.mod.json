@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "quickcommands",
+  "version": "1.0.0",
+  "name": "Quick Commands",
+  "description": "Кнопки швидких команд у чаті",
+  "environment": "client",
+  "entrypoints": { "client": ["com.quickcommands.QuickCommandsClient"] },
+  "depends": { "fabricloader": ">=0.16.0", "minecraft": "1.21.1", "java": ">=21", "fabric-api": "*" }
+}
